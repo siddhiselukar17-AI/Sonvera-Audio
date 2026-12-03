@@ -1,0 +1,958 @@
+[
+ {
+  "id": "auto-accessories-cables",
+  "slug": "auto-accessories-cables",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Cables",
+  "blurb": "Link, power and interconnect cables for tidy, low-noise installs.",
+  "facets": [],
+  "productCount": 11,
+  "palette": 6,
+  "art": "cable"
+ },
+ {
+  "id": "auto-accessories-interfaces",
+  "slug": "auto-accessories-interfaces",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Interfaces",
+  "blurb": "Interfaces that keep factory controls and displays working.",
+  "facets": [],
+  "productCount": 1,
+  "palette": 6,
+  "art": "processor"
+ },
+ {
+  "id": "auto-accessories-others",
+  "slug": "auto-accessories-others",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Installation Extras",
+  "blurb": "Install extras and vehicle kits that do not fit elsewhere.",
+  "facets": [],
+  "productCount": 31,
+  "palette": 6,
+  "art": "kit"
+ },
+ {
+  "id": "auto-accessories-provided",
+  "slug": "auto-accessories-provided",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Provided Items",
+  "blurb": "Items provided with Sonvera amplifiers.",
+  "facets": [],
+  "productCount": 0,
+  "palette": 6,
+  "art": "kit"
+ },
+ {
+  "id": "auto-accessories-remote-controller",
+  "slug": "auto-accessories-remote-controller",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Remote Controllers",
+  "blurb": "Wired and wireless controllers for volume, source and presets.",
+  "facets": [],
+  "productCount": 8,
+  "palette": 6,
+  "art": "remote"
+ },
+ {
+  "id": "auto-accessories-sound-tuning-tools",
+  "slug": "auto-accessories-sound-tuning-tools",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Sound Tuning Tools",
+  "blurb": "Tools for measuring and tuning a system.",
+  "facets": [],
+  "productCount": 1,
+  "palette": 6,
+  "art": "processor"
+ },
+ {
+  "id": "auto-accessories-speaker-grilles",
+  "slug": "auto-accessories-speaker-grilles",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Speaker Grilles",
+  "blurb": "Protective grilles sized for each driver.",
+  "facets": [],
+  "productCount": 10,
+  "palette": 6,
+  "art": "grille"
+ },
+ {
+  "id": "auto-accessories-speaker-mounts",
+  "slug": "auto-accessories-speaker-mounts",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Speaker Mounts",
+  "blurb": "Vehicle-specific rings and brackets for a factory-grade fit.",
+  "facets": [],
+  "productCount": 45,
+  "palette": 6,
+  "art": "ring"
+ },
+ {
+  "id": "auto-accessories-speaker-wire",
+  "slug": "auto-accessories-speaker-wire",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Speaker Wire Adapters",
+  "blurb": "Plug-and-play adapters that keep the factory connector.",
+  "facets": [],
+  "productCount": 10,
+  "palette": 6,
+  "art": "cable"
+ },
+ {
+  "id": "auto-accessories-streaming-device",
+  "slug": "auto-accessories-streaming-device",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "Streaming Devices",
+  "blurb": "Bluetooth and streaming add-ons for older systems.",
+  "facets": [],
+  "productCount": 1,
+  "palette": 6,
+  "art": "source"
+ },
+ {
+  "id": "auto-accessories-t-harness",
+  "slug": "auto-accessories-t-harness",
+  "division": "automotive",
+  "parentId": "auto-accessories",
+  "kind": "subcategory",
+  "title": "T-Harnesses",
+  "blurb": "Vehicle-specific T-harnesses for plug-and-play installs.",
+  "facets": [],
+  "productCount": 24,
+  "palette": 6,
+  "art": "harness"
+ },
+ {
+  "id": "auto-accessories",
+  "slug": "auto-accessories",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "Accessories",
+  "blurb": "Harnesses, cables, adapters, remotes and mounting parts that make an install clean and reversible.",
+  "facets": [],
+  "productCount": 142,
+  "palette": 6,
+  "art": "kit"
+ },
+ {
+  "id": "auto-amplifiers-accessories",
+  "slug": "auto-amplifiers-accessories",
+  "division": "automotive",
+  "parentId": "auto-amplifiers",
+  "kind": "subcategory",
+  "title": "Accessories",
+  "blurb": "Installation parts and extras for this range.",
+  "facets": [],
+  "productCount": 0,
+  "palette": 6,
+  "art": "kit"
+ },
+ {
+  "id": "auto-amplifiers-vector",
+  "slug": "auto-amplifiers-vector",
+  "division": "automotive",
+  "parentId": "auto-amplifiers",
+  "kind": "series",
+  "title": "Vector Amplifiers",
+  "blurb": "Amplifiers from the Vector line, amplifiers with a built-in digital processing core.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 4,
+  "palette": 3,
+  "art": "amp"
+ },
+ {
+  "id": "auto-amplifiers-lumen",
+  "slug": "auto-amplifiers-lumen",
+  "division": "automotive",
+  "parentId": "auto-amplifiers",
+  "kind": "series",
+  "title": "Lumen Amplifiers",
+  "blurb": "Amplifiers from the Lumen line, accessible, clean sound that upgrades any system.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 2,
+  "palette": 2,
+  "art": "amp"
+ },
+ {
+  "id": "auto-amplifiers-strata",
+  "slug": "auto-amplifiers-strata",
+  "division": "automotive",
+  "parentId": "auto-amplifiers",
+  "kind": "series",
+  "title": "Strata Amplifiers",
+  "blurb": "Amplifiers from the Strata line, compact, efficient power for every install.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 5,
+  "palette": 4,
+  "art": "amp"
+ },
+ {
+  "id": "auto-amplifiers-zenith",
+  "slug": "auto-amplifiers-zenith",
+  "division": "automotive",
+  "parentId": "auto-amplifiers",
+  "kind": "series",
+  "title": "Zenith Amplifiers",
+  "blurb": "Amplifiers from the Zenith line, our no-compromise reference line.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 4,
+  "palette": 0,
+  "art": "amp"
+ },
+ {
+  "id": "auto-amplifiers-aria",
+  "slug": "auto-amplifiers-aria",
+  "division": "automotive",
+  "parentId": "auto-amplifiers",
+  "kind": "series",
+  "title": "Aria Amplifiers",
+  "blurb": "Amplifiers from the Aria line, refined, detail-first high-end performance.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 2,
+  "palette": 1,
+  "art": "amp"
+ },
+ {
+  "id": "auto-amplifiers",
+  "slug": "auto-amplifiers",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "Amplifiers",
+  "blurb": "Efficient, stable power with generous headroom, from compact mono blocks to multichannel designs.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 17,
+  "palette": 6,
+  "art": "amp"
+ },
+ {
+  "id": "auto-dsp-amplifiers-accessories",
+  "slug": "auto-dsp-amplifiers-accessories",
+  "division": "automotive",
+  "parentId": "auto-dsp-amplifiers",
+  "kind": "subcategory",
+  "title": "Accessories",
+  "blurb": "Installation parts and extras for this range.",
+  "facets": [],
+  "productCount": 0,
+  "palette": 6,
+  "art": "kit"
+ },
+ {
+  "id": "auto-dsp-amplifiers-vector",
+  "slug": "auto-dsp-amplifiers-vector",
+  "division": "automotive",
+  "parentId": "auto-dsp-amplifiers",
+  "kind": "series",
+  "title": "Vector DSP Amplifiers",
+  "blurb": "DSP Amplifiers from the Vector line, amplifiers with a built-in digital processing core.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 6,
+  "palette": 3,
+  "art": "dsp"
+ },
+ {
+  "id": "auto-dsp-amplifiers-lumen",
+  "slug": "auto-dsp-amplifiers-lumen",
+  "division": "automotive",
+  "parentId": "auto-dsp-amplifiers",
+  "kind": "series",
+  "title": "Lumen DSP Amplifiers",
+  "blurb": "DSP Amplifiers from the Lumen line, accessible, clean sound that upgrades any system.",
+  "facets": [],
+  "productCount": 0,
+  "palette": 2,
+  "art": "dsp"
+ },
+ {
+  "id": "auto-dsp-amplifiers",
+  "slug": "auto-dsp-amplifiers",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "DSP Amplifiers",
+  "blurb": "Amplifiers with an integrated processing core for precise time alignment and equalisation.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 8,
+  "palette": 6,
+  "art": "dsp"
+ },
+ {
+  "id": "auto-merchandising",
+  "slug": "auto-merchandising",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "Merchandising",
+  "blurb": "Apparel and display items for fans, installers and showrooms.",
+  "facets": [],
+  "productCount": 16,
+  "palette": 6,
+  "art": "apparel"
+ },
+ {
+  "id": "auto-processors-accessories",
+  "slug": "auto-processors-accessories",
+  "division": "automotive",
+  "parentId": "auto-processors",
+  "kind": "subcategory",
+  "title": "Accessories",
+  "blurb": "Installation parts and extras for this range.",
+  "facets": [],
+  "productCount": 0,
+  "palette": 6,
+  "art": "kit"
+ },
+ {
+  "id": "auto-processors-pulse",
+  "slug": "auto-processors-pulse",
+  "division": "automotive",
+  "parentId": "auto-processors",
+  "kind": "series",
+  "title": "Pulse Processors",
+  "blurb": "Processors from the Pulse line, high-resolution signal processors.",
+  "facets": [],
+  "productCount": 1,
+  "palette": 3,
+  "art": "processor"
+ },
+ {
+  "id": "auto-processors",
+  "slug": "auto-processors",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "Processors",
+  "blurb": "High-resolution signal processors that tie a whole system together.",
+  "facets": [],
+  "productCount": 4,
+  "palette": 6,
+  "art": "processor"
+ },
+ {
+  "id": "auto-speakers-lumen",
+  "slug": "auto-speakers-lumen",
+  "division": "automotive",
+  "parentId": "auto-speakers",
+  "kind": "series",
+  "title": "Lumen Speakers",
+  "blurb": "Speakers from the Lumen line, accessible, clean sound that upgrades any system.",
+  "facets": [
+   {
+    "key": "productType",
+    "label": "Product type"
+   },
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 27,
+  "palette": 2,
+  "art": "speaker"
+ },
+ {
+  "id": "auto-speakers-zenith",
+  "slug": "auto-speakers-zenith",
+  "division": "automotive",
+  "parentId": "auto-speakers",
+  "kind": "series",
+  "title": "Zenith Speakers",
+  "blurb": "Speakers from the Zenith line, our no-compromise reference line.",
+  "facets": [
+   {
+    "key": "productType",
+    "label": "Product type"
+   },
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 8,
+  "palette": 0,
+  "art": "speaker"
+ },
+ {
+  "id": "auto-speakers-aria-ii",
+  "slug": "auto-speakers-aria-ii",
+  "division": "automotive",
+  "parentId": "auto-speakers",
+  "kind": "series",
+  "title": "Aria II Speakers",
+  "blurb": "Speakers from the Aria II line, the second generation of our detail-first high-end line.",
+  "facets": [
+   {
+    "key": "productType",
+    "label": "Product type"
+   },
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 10,
+  "palette": 1,
+  "art": "speaker"
+ },
+ {
+  "id": "auto-speakers-aria",
+  "slug": "auto-speakers-aria",
+  "division": "automotive",
+  "parentId": "auto-speakers",
+  "kind": "series",
+  "title": "Aria Speakers",
+  "blurb": "Speakers from the Aria line, refined, detail-first high-end performance.",
+  "facets": [
+   {
+    "key": "productType",
+    "label": "Product type"
+   },
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 5,
+  "palette": 1,
+  "art": "speaker"
+ },
+ {
+  "id": "auto-speakers",
+  "slug": "auto-speakers",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "Speakers",
+  "blurb": "Tweeters, midranges, woofers, coaxials and component kits tuned for a wide, focused soundstage.",
+  "facets": [
+   {
+    "key": "productType",
+    "label": "Product type"
+   },
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 51,
+  "palette": 6,
+  "art": "speaker"
+ },
+ {
+  "id": "auto-subwoofer-boxes-lumen",
+  "slug": "auto-subwoofer-boxes-lumen",
+  "division": "automotive",
+  "parentId": "auto-subwoofer-boxes",
+  "kind": "series",
+  "title": "Lumen Subwoofer Boxes",
+  "blurb": "Subwoofer Boxes from the Lumen line, accessible, clean sound that upgrades any system.",
+  "facets": [
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 10,
+  "palette": 2,
+  "art": "box"
+ },
+ {
+  "id": "auto-subwoofer-boxes-aria-ii",
+  "slug": "auto-subwoofer-boxes-aria-ii",
+  "division": "automotive",
+  "parentId": "auto-subwoofer-boxes",
+  "kind": "series",
+  "title": "Aria II Subwoofer Boxes",
+  "blurb": "Subwoofer Boxes from the Aria II line, the second generation of our detail-first high-end line.",
+  "facets": [
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 2,
+  "palette": 1,
+  "art": "box"
+ },
+ {
+  "id": "auto-subwoofer-boxes",
+  "slug": "auto-subwoofer-boxes",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "Subwoofer Boxes",
+  "blurb": "Tuned enclosures and active bass boxes that bring clean low end to compact spaces.",
+  "facets": [
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 12,
+  "palette": 6,
+  "art": "box"
+ },
+ {
+  "id": "auto-subwoofers-lumen",
+  "slug": "auto-subwoofers-lumen",
+  "division": "automotive",
+  "parentId": "auto-subwoofers",
+  "kind": "series",
+  "title": "Lumen Subwoofers",
+  "blurb": "Subwoofers from the Lumen line, accessible, clean sound that upgrades any system.",
+  "facets": [
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 6,
+  "palette": 2,
+  "art": "subwoofer"
+ },
+ {
+  "id": "auto-subwoofers-aria-ii",
+  "slug": "auto-subwoofers-aria-ii",
+  "division": "automotive",
+  "parentId": "auto-subwoofers",
+  "kind": "series",
+  "title": "Aria II Subwoofers",
+  "blurb": "Subwoofers from the Aria II line, the second generation of our detail-first high-end line.",
+  "facets": [
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 4,
+  "palette": 1,
+  "art": "subwoofer"
+ },
+ {
+  "id": "auto-subwoofers",
+  "slug": "auto-subwoofers",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "Subwoofers",
+  "blurb": "Low-distortion drivers that add depth and weight without smearing the midrange.",
+  "facets": [
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 10,
+  "palette": 6,
+  "art": "subwoofer"
+ },
+ {
+  "id": "marine-accessories-interfaces",
+  "slug": "marine-accessories-interfaces",
+  "division": "marine",
+  "parentId": "marine-accessories",
+  "kind": "subcategory",
+  "title": "Interfaces",
+  "blurb": "Interfaces that keep factory controls and displays working.",
+  "facets": [],
+  "productCount": 2,
+  "palette": 5,
+  "art": "processor"
+ },
+ {
+  "id": "marine-accessories-remote-controller",
+  "slug": "marine-accessories-remote-controller",
+  "division": "marine",
+  "parentId": "marine-accessories",
+  "kind": "subcategory",
+  "title": "Remote Controllers",
+  "blurb": "Wired and wireless controllers for volume, source and presets.",
+  "facets": [],
+  "productCount": 3,
+  "palette": 5,
+  "art": "remote"
+ },
+ {
+  "id": "marine-accessories",
+  "slug": "marine-accessories",
+  "division": "marine",
+  "parentId": null,
+  "kind": "category",
+  "title": "Marine Accessories",
+  "blurb": "Harnesses, cables, adapters, remotes and mounting parts that make an install clean and reversible.",
+  "facets": [],
+  "productCount": 5,
+  "palette": 5,
+  "art": "kit"
+ },
+ {
+  "id": "marine-amplifiers-zenith",
+  "slug": "marine-amplifiers-zenith",
+  "division": "marine",
+  "parentId": "marine-amplifiers",
+  "kind": "series",
+  "title": "Zenith Amplifiers",
+  "blurb": "Amplifiers from the Zenith line, our no-compromise reference line.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 6,
+  "palette": 0,
+  "art": "amp"
+ },
+ {
+  "id": "marine-amplifiers",
+  "slug": "marine-amplifiers",
+  "division": "marine",
+  "parentId": null,
+  "kind": "category",
+  "title": "Marine Amplifiers",
+  "blurb": "Efficient, stable power with generous headroom, from compact mono blocks to multichannel designs.",
+  "facets": [
+   {
+    "key": "class",
+    "label": "Circuit class"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   }
+  ],
+  "productCount": 6,
+  "palette": 5,
+  "art": "amp"
+ },
+ {
+  "id": "marine-source-units-cadenza",
+  "slug": "marine-source-units-cadenza",
+  "division": "marine",
+  "parentId": "marine-source-units",
+  "kind": "series",
+  "title": "Cadenza Source Units",
+  "blurb": "Source Units from the Cadenza line, marine-grade source units.",
+  "facets": [],
+  "productCount": 1,
+  "palette": 5,
+  "art": "source"
+ },
+ {
+  "id": "marine-source-units",
+  "slug": "marine-source-units",
+  "division": "marine",
+  "parentId": null,
+  "kind": "category",
+  "title": "Marine Source Units",
+  "blurb": "Marine-grade source units with streaming and simple zone control.",
+  "facets": [],
+  "productCount": 1,
+  "palette": 5,
+  "art": "source"
+ },
+ {
+  "id": "marine-speakers-zenith",
+  "slug": "marine-speakers-zenith",
+  "division": "marine",
+  "parentId": "marine-speakers",
+  "kind": "series",
+  "title": "Zenith Speakers",
+  "blurb": "Speakers from the Zenith line, our no-compromise reference line.",
+  "facets": [
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 6,
+  "palette": 0,
+  "art": "speaker"
+ },
+ {
+  "id": "marine-speakers",
+  "slug": "marine-speakers",
+  "division": "marine",
+  "parentId": null,
+  "kind": "category",
+  "title": "Marine Speakers",
+  "blurb": "Tweeters, midranges, woofers, coaxials and component kits tuned for a wide, focused soundstage.",
+  "facets": [
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 6,
+  "palette": 5,
+  "art": "speaker"
+ },
+ {
+  "id": "marine-subwoofers-zenith",
+  "slug": "marine-subwoofers-zenith",
+  "division": "marine",
+  "parentId": "marine-subwoofers",
+  "kind": "series",
+  "title": "Zenith Subwoofers",
+  "blurb": "Subwoofers from the Zenith line, our no-compromise reference line.",
+  "facets": [
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 4,
+  "palette": 0,
+  "art": "subwoofer"
+ },
+ {
+  "id": "marine-subwoofers",
+  "slug": "marine-subwoofers",
+  "division": "marine",
+  "parentId": null,
+  "kind": "category",
+  "title": "Marine Subwoofers",
+  "blurb": "Low-distortion drivers that add depth and weight without smearing the midrange.",
+  "facets": [
+   {
+    "key": "size",
+    "label": "Size"
+   },
+   {
+    "key": "rms",
+    "label": "Power RMS"
+   },
+   {
+    "key": "impedance",
+    "label": "Impedance"
+   }
+  ],
+  "productCount": 4,
+  "palette": 5,
+  "art": "subwoofer"
+ },
+ {
+  "id": "marine-range",
+  "slug": "marine-range",
+  "division": "marine",
+  "parentId": null,
+  "kind": "category",
+  "title": "Marine Range",
+  "blurb": "The complete Sonvera marine range. Browse by product type from the Marine menu.",
+  "facets": [],
+  "productCount": 0,
+  "palette": 5,
+  "art": "speaker"
+ },
+ {
+  "id": "miscellaneous",
+  "slug": "miscellaneous",
+  "division": "automotive",
+  "parentId": null,
+  "kind": "category",
+  "title": "Miscellaneous",
+  "blurb": "Items that do not fit another collection.",
+  "facets": [],
+  "productCount": 0,
+  "palette": 6,
+  "art": "kit"
+ }
+]
